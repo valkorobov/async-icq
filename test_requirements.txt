@@ -7,7 +7,7 @@ bleach==4.1.0
 certifi==2024.7.4
 charset-normalizer==2.0.10
 colorama==0.4.4
-docutils==0.18.1
+docutils==0.23.1
 frozenlist==1.2.0
 idna==3.7
 importlib-metadata==4.10.1
