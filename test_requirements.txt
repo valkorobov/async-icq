@@ -22,7 +22,7 @@ psutil==5.9.0
 py==1.11.0
 Pygments==2.15.0
 pyparsing==3.0.7
-pytest==6.2.5
+pytest==9.0.3
 pytest-asyncio==0.17.2
 pytest-xdist==2.5.0
 readme-renderer==32.0
